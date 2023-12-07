@@ -1,3 +1,5 @@
+# Microsoft Teams Handleidingen
+
 Je kunt met Teams collega’s uitnodigen om te chatten, te vergaderen, bellen en samen te werken. Dit kan allemaal op één plek, waar je ook bent.
 
 # Compatibiliteit
