@@ -1,4 +1,4 @@
-INLEIDING
+# INLEIDING
 Een medewerker heeft telefoonnummer 1234 en maakt gebruik van de diensten van een secretariaat. Hij/zij wil kunnen kiezen om gesprekken direct door te schakelen naar het secretariaat op nummer 5678 of om deze zelf op te nemen. In alle gevallen moet het secretariaat hem/haar wel kunnen bellen, ook als het eigen telefoonnummer doorgeschakeld is naar het secretariaat.
 
 # VOOR JE BEGINT
